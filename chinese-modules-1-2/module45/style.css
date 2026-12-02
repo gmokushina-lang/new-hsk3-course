@@ -4,3 +4,11 @@
 body:has(.course-home){height:auto!important;min-height:100dvh;overflow-y:auto!important}
 #screen:has(.course-home),#screen:has(.course-home) .body{height:auto!important;max-height:none!important;overflow:visible!important}
 .course-home{height:auto!important;max-height:none!important;overflow:visible!important;flex-shrink:0}
+/* Let the catalog participate in document layout, outside the fixed slide stage. */
+html:has(.course-home){height:auto!important;overflow-y:auto!important}
+body:has(.course-home) #stage{position:relative!important;left:0!important;top:0!important;transform:none!important;width:100%!important;height:auto!important;min-height:100dvh!important;overflow:visible!important}
+body:has(.course-home) #screen{position:relative!important;inset:auto!important;width:auto!important;min-height:0!important;margin:0!important;padding:100px 4vw 100px!important;display:block!important}
+body:has(.course-home) #stage>footer{position:relative!important;inset:auto!important}
+@media(max-width:800px){body:has(.course-home) #viewport{position:relative!important;height:auto!important;overflow:visible!important}body:has(.course-home) #screen{padding:14px 12px 30px!important;flex:none!important}}
+html:has(.course-home){height:auto!important;min-height:100%!important;overflow:auto!important}
+body:has(.course-home){height:auto!important;overflow:visible!important}
